@@ -1,0 +1,4 @@
+Zero is not a positive or negative number
+A root of an equation is some value of a variable (or some value of all variables) that makes the equation true (for example, for the equation $x+2=5$, $x=3$ would make the equation true so the root is $x=3$, i.e. that x is equal to 3). Equations can have many roots. More about roots in graphical analysis.
+
+to-do: remainder, factors, prime factors
