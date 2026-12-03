@@ -1,0 +1,29 @@
+Points on a rigid body remain the same distance from each other
+General planar motion is broken down into translation and fixed-axis (relative to object) rotation
+Angular velocity $\omega=\dot\theta$ in radians per second and angular acceleration $\alpha=\dot\omega=\ddot\theta$ 
+Centripetal acceleration $a_r=\omega^2r$, pointing towards the axis of rotation
+Tangential velocity $v_t=\omega r$ and tangential acceleration $a_t=r\alpha$
+
+Cant reduce general planar motion to only fixed-axis in some cases by using a varying centre axis
+To find centre, find intersection of perpendicular lines to any two velocities of points on the rigid body
+Instantaneous centre can be used to find velocities of other points on the rigid body
+
+A velocity $v_{B/A}$ is the vector velocity of $B$ given $A$ as the fixed-axis of rotation
+Choose some point $A$, where the translation part is the non-rotating object with the velocity of $A$, and the rotational part (about $A$) has $A$ as fixed
+Then for some point $B$, it's translation part will equal $A$, so it's rotation velocity about $A$ is its actual velocity minus the velocity of $A$, so $v_B=v_A+v_{B/A}$
+
+For acceleration, choose two points, which will have different resultant acceleration, and again split into translation and fixed-axis rotation
+There is centripetal and tangential accelerations of $B$ relative to $A$
+So equation for acceleration is $a_B=a_A+a_{B/A}$
+
+In linear motion, there is Force $F=ma$ and displacement is $s=v_0t+\frac12at^2$
+In rotational motion, there is Torque $T=I\alpha$ and angular displacement is $\theta=\omega_0t+\frac12\alpha t^2$
+Moment of Inertia $I$ is the constant of proportionallity between torque and angular acceleration
+Linear momentum is $p=mv$ and angular momentum $L=I\omega$
+Power $P=Fv$ or $P=T\omega$
+Work done $W=\int Fds$ or $W=\int Td\theta$
+Kinetic energy $KE=\frac12mv^2$ or $KE=\frac12I\omega^2$
+
+
+-- Own thoughts for later
+In depth description of vector stuff vs scalar stuff

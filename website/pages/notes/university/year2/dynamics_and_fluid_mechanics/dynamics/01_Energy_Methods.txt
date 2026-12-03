@@ -1,0 +1,13 @@
+For a constant force $\sum F$, work done is the change in kinetic energy - $\sum Fd=\frac 12m(v_2-v_1)$
+For non constant force, it can be written as a function of the the path travelled, so change in energy $\Delta U=\int^{r_2}_{r_1}(\sum F)\dot dr=\int^{s_2}_{s_1}\sum Fds$ where $r$ is position travelled and $s$ is path coordinate
+This is the principle of work and energy
+Conservative forces are functions of relative position only (GPE and EE)
+Conservative forces keep energy in the system, so if only conservative $U=PE+KE$
+$PE_1+KE_1+U_{12}=PE_2+KE_2$ where $U_{12}$ is all the non-conservative energy
+Coefficient of friction $F=-\mu N$, where $F$ is friction force and $N$ is normal force
+Static coefficient of friction $\mu_s$ is greater than kinematic coefficient $\mu_k$
+
+
+-- Own thoughts for later
+Think of spring the same as a gravitational field, with position 0 on a spring being like at the centre of the Earth and moving in any direction will remove energy from the object
+Everything is relative, nothing is absolute, nothing is 100% accurate, nothing is 100% certain

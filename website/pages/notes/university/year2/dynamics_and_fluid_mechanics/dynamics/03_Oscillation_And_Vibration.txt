@@ -1,0 +1,14 @@
+The governing equation is the differentiation of PE + KE = constant
+If taken with distance relative to equilibrium position, this should yield some $A\ddot x+bx=0$
+The natural frequency is $\sqrt\frac BA$
+
+1 Hertz is $2\pi$ radians per second
+
+The governing equation for a mass on a spring $m\ddot x+kx=0$ where $x$ is distance from equilibrium position
+Natural frequency $\omega=\sqrt\frac km$
+Moment of inertia of an object about a pivot is $\frac12mr^2$
+Giverning equation for pendulum is $r\ddot\theta+g\theta$ for small values of $\theta$
+Natural frequency, similarly, is $\omega=\sqrt\frac gr$
+For torsional spring, $T=k\theta$
+
+
