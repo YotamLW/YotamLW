@@ -1,0 +1,8 @@
+It's all about scope made by braces
+
+Constants are values known at compile time that are substituted by their actual value when the code compiles
+Constants are always immutable
+The convention for constant names is all upper case with underscores
+
+Variables are immutable by default but can be declared mutable by adding `mut` before
+The convention for variable names is all lower case with underscores

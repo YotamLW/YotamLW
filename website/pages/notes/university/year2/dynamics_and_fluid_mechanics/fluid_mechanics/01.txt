@@ -1,0 +1,40 @@
+Solids and fluids can be differentiated by their reaction to applied stresses; a solid resists shear stress by static deformation whereas a fluid deforms continuously for as long as it is applied
+The continuum hypothesis treats fluids as a continuum rather than many finitely small particles with gaps, however molecular theory (finitely small particles) is used to calculate fluid properties associated with molecular motion (e.g. viscosity)
+Continuum hypothesis is not an appropriate model for rarefied gas dynamics (low pressures and density so molecules are far apart)
+
+When a fluid moves over a surface the molecules directly in contact with the wall do not move - no slip condition
+The velocity of particles in the fluid increases the further they are from the wall
+Boundary layer is the layer between the wall and the part of the fluid where the speed is at "free-stream" velocity
+This is usually up to the point where velocity is 99% of free-stream velocity $U_0$
+Boundary layer thickness denoted $\delta$
+
+Fluids have surface tension which depends on both fluids on either side of the boundary
+As there is more fluid, gravity overwhelms the surface tension, so it deforms from spherical droplets
+Tensiometer used to measure surface tension
+Surface tension $Y$ or $\sigma$ is force per length
+
+Internal pressure is higher than outside pressure because the surface tension pulls the bubble inwards
+For a cylinder, interior pressure is higher than outer pressure by $\Delta p=\frac YR$
+For a sphere $\Delta p=\frac{2Y}R$
+Bubbles have two surfaces so assume $\Delta p=\frac{4Y}R
+For some arbitrary curved shape with radii of two direction $R_1$ and $R_2$, the $\Delta p=Y(\frac1{R_1}+\frac1{R_2})$
+
+Assume a capillary tube is sticking out of a liquid at an angle $\theta$ (can be more than 90)
+Assume liquid sticks out of the tube up a height $h$
+Appaarently, surface area of tube times the surface tension time $\cos\theta$ equals the weight of the liquid of height $h$
+So $h=\frac{2Y\cos\theta}{R\rho g}$
+
+Pressure $p=\frac{\delta F}{\delta A}$, so pressure is the force over an infinitesimal area
+Archimedes principle - buoyant force (upwards) is equal to weight of fluid displaced
+Pressure on a stationary object at any point at the same depth is the same
+
+The pressure at a height is only dependent on the height of fluid above it, and not it's shape or ammount [because for a smaller size of fluid above, the interface to push against it is as small as that size, so it doesn't matter if there is less, like a queue]
+Pressure at the bottom is simply $p=\rho gh$
+Absolute pressure is measured relative to nothing, gauge pressure is relative to atmospheric pressure = 1 bar = 1 atmosphere = 1 kPa
+Manometer is an instrument to determine static pressure by simply attaching an open-ended vertical tube and measuring it's height
+Need to account for capillary rise for narrow tubes
+A U-tube manometer is a curved tube open at one end and attached to a sample fluid at another
+The pressure of the sample fluid (relative to atmosphere) si $p=\rho_mgh_m-\rho_sgh_s$ where $\rho_m$ is density of manometer fluid, $h_m$ is height difference of manometer fluid height on open end minus height of manometer fluid on sample end, and $h_s$ is height from manometer fluid to sample connection on the sample end
+Disregard the fluid in the bend, the bottom height of the manometer fluid should be above it
+U-tube gauge is a little U-tube manometer below a pipe to measure the pressure difference between the two points (need to account for height of fluid from target point to the manometer fluid)
+An inclined manometer (at a known angle) gives more precision because height is the same and the angle gives more length to measure
