@@ -1,0 +1,2 @@
+Convention closing brace on newline same indent as line of opening brace and should be first character of line don't try to compact by stacking closing braces to end of line unless one-line brace (opening and closing brace on same line) tried once but looks weird and makes keeping track of scope harder so code is less readable so might as well use Python if doing that
+Cann add underscores between characters of written numbers to make them more readable

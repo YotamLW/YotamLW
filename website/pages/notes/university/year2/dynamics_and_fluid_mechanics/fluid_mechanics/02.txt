@@ -1,0 +1,41 @@
+Viscosity is a fluid property which resists shear
+For a plate moving over another with a fluid between it, the shear strain $\phi$ is the parallel distance $x$ it moves divided by the perpendicular distance $y$ between the plates
+So rate of shear (strain) is the speed divided by distance $\dot\phi=\frac uy$
+Shear stress is proportional to shear strain apparently so Newton's law of viscosity is $\tau=\mu\frac{du}{dy}$ (where shear stress is force per area, where force is on the same plane as the area)
+Assume small gap so linear velocity profile, so shear stress $\tau=\mu\frac ud$ where $u$ is speed of plate and $d$ is distance between plates (thickness of fluid)
+If non-linear profile, then estimate gradient immediately next to the plane for equation
+The dynamic viscosity is $\mu$, and kinematic viscosity $\nau=\frac\mu\rho$
+
+Newtonian fluids behave according to newton's law of viscosity, so dynamic viscosity is constant (straight line for shear stress on rate of shear)
+[Don't need to remember the following]
+Plastic fluids - must be minimum shear stress to start flowing (so a $\tau=A+V(\frac{du}{dy})^n)$
+Pseudo plastic - more stress makes it flow easier
+Dilatant substance - more stress makes it flow harder
+Thixotropic - stress for longer makes it flow easier
+Rheopectic - stress for longer makes it flow harder
+Viscoelastic - newtonian under time-invariant conditions, else plastic (cornstarch mixture)
+
+Ideal fluids are frictionless and incompressible, because apparently viscous fluids are hard to do simple maths with
+Ideal fluids are also referred to as inviscid
+For inviscid fluids, assume no boundary layer and that fluid just goes right on by
+
+Reynolds number is a dimensionless quantity for objects moving through fluid $Re=\frac{UL}\nau$ where $U$ is velocity of approaching fluid, $L$ is characteristic length of object and $\nau=\frac\mu\rho$ is the kinematic viscosity
+Need to determine what the characteristic length is (e.g. radius or diameter)
+It is the ratio of inertial forces to viscous forces, so more dominant inertial forces means a higher Reynolds number
+Critical Reynolds number distinguishes between laminar and turbulent flow
+The lower the Reynolds number the more important the viscous force (so typically smoother / laminar flow)
+Tiny particles / things often have lower a Reynolds number
+
+For flow with a low Reynolds number, streamlines are continuous lines through the fluid that represent its flow (follows velocity at every point)
+Streamlines do not intersect and there is no flow between them, also they may change with time
+Pathlines are a trace of the path some point of the fluid has taken (relative to the absolute perspective)
+Streaklines are the path some point of the fluid has taken relative to the fluid, so the previous aprts of the path move with the fluid
+Stagnation points are where flow is stationary
+
+Laminar flow - fluid moves along smooth lines, low Reynolds number, and can be modelled with Newton's law of viscosity
+Turbulent flow - irregular swirling paths
+Turbulent flow begins at ~2000 for pipe flow and ~100k for boundary layers
+
+mass should be conserved in the control volume so mass of fluid in is the same as that going out
+Continuity equation $\rho_1A_1u_1=\rho_2A_2u_2$ = constant (symbol $Q$ is being used as volume per second)
+

@@ -1,8 +1,29 @@
 It's all about scope made by braces
+Compile-time errors happen when you try to do something you shouldn't do (based on the current definition)
+
+[keywords, expressions, statements, spam variables & constants]
+
+-- Declaration
 
 Constants are values known at compile time that are substituted by their actual value when the code compiles
 Constants are always immutable
 The convention for constant names is all upper case with underscores
+Constants are declared using the keyword `const` as `const <CONSTANT_NAME>`
 
-Variables are immutable by default but can be declared mutable by adding `mut` before
+Variables are immutable by default
 The convention for variable names is all lower case with underscores
+Variables can be made mutable with the `mut` keyword
+Variables are declared using the keyword `let` as `let <variable_name>`, and can be made mutable by `let mut <variable_name>`
+
+Variables can be shadowed - declaring a variable of the same name makes the former inaccessible
+
+-- Types
+
+Rust is statically typed, so type of every variable must be known by compiler at compile time
+Compiler can sometimes infer type
+To set a type, the notation `: <type>` is used immediately after the declaration e.g. `let <name>: <type>`
+
+Scalar types represent one value and are : integers, floating-point numbers, booleans and characters
+
+
+A variables type cannot be mutated
