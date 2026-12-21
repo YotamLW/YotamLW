@@ -1,0 +1,9 @@
+Just assume drag is a function of only diameter, velocity, fluid density and fluid viscosity $\mu$
+For low Re << 1, inertial forces are negligible, which are dependent on density so density does not need to be accounted for
+Now do some dimensional analysis jazz so you get drag $D=kdv\mu$ where $k$ is a dimensionless constant
+This is Stoke's law (only valid for Re << 1)
+For a sphere, $k=3\pi$ so $D=3\pi dv\mu$
+Apparently Stoke's law is valid for Re < 2
+Power laws are good because they scale correctly
+
+Drag coefficient $C_D$ (non-dimensional) is a ratio of drag force divided by pressure difference times area

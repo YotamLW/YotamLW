@@ -35,7 +35,3 @@ Stagnation points are where flow is stationary
 Laminar flow - fluid moves along smooth lines, low Reynolds number, and can be modelled with Newton's law of viscosity
 Turbulent flow - irregular swirling paths
 Turbulent flow begins at ~2000 for pipe flow and ~100k for boundary layers
-
-mass should be conserved in the control volume so mass of fluid in is the same as that going out
-Continuity equation $\rho_1A_1u_1=\rho_2A_2u_2$ = constant (symbol $Q$ is being used as volume per second)
-

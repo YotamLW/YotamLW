@@ -1,0 +1,26 @@
+Mass should be conserved in the control volume so mass of fluid in is the same as that going out
+Continuity equation $\rho_1A_1u_1=\rho_2A_2u_2$ = constant (symbol $Q$ is being used as volume per second ($Au$))
+
+For a volume being drained at a rate dependent on height of fluid, differential equation
+
+Bernoulli Euqation : KE + PE + $p$ = constant where $p$ is static pressure; the pressure a fluid exerts on a point
+High speed means higher kinetic energy so lower static pressure
+Venturi tube is a manometer setup over a wide and narrow part of a tube to measure flow rate
+This means that for fluids in motion pressure can vary whilst at the same altitude
+
+Derivation of Bernoulli :
+Assume some stream-tube with a different area at far end, with fluid flowing to that end
+Sum of forces $F=\Delta\dot p$ and $p=mv$ so $F=\Delta(\dot mv)$
+$\dot m$ will be constant at both ends, but momentum changes so $F=\dot m((v+\delta v)-v)=\dot m\delta v$
+The tube is inclined at an angle above the horizontal, and there is pressure on the sides from surrounding fluid
+On the tube: there is a force due to pressure on the near end $pA$, an opposing force due to pressure on far end $(p+\delta p)(A+\delta A)$, a force due to side pressure $p_\text{side}\delta A$, and weight force against motion $mg\cos\theta$
+So all-together: $F=pA-(p+\delta p)(A+\delta A)+p_\text{side}\delta A-mg\cos\theta$
+Bad proof
+
+Euler's equation $\frac1\rho\frac{dp}{ds}+v\frac{dv}{ds}+g\frac{dz}{ds}=0$ which relates pressure, speed and elevation
+This equation is for streamlines where $s$ is length along the streamline
+Need to know relation between density and pressure, but for incompressible fluids this simplifies to $\frac1\rho p+\frac12v^2+gz=$ constant
+So Bernoulli equation is $p+\frac12\rhov^2+\rho gz=$ constant, where the constant is the same along streamlines
+The terms of the equation represent energy per unit volume, and contribute to static, dynamic and elevation pressure respectively
+Stagnation / Pitot pressure is when dynamic pressure is zero (therefore can always be calculated as the sum of static and dynamic pressure)
+Bernoulli equation can be written with coefficient 1 for $z$ so all units are length and all components are referred to as head (static, dynamic, elevation, total)
